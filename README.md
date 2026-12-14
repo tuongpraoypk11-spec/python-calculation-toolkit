@@ -1,61 +1,37 @@
-# 🧮 Python Calculation Toolkit
+## 🧮 Python Calculation Toolkit
 
-### Basic Mathematical Functions & Utilities
+A collection of beginner-friendly Python programs for mathematical operations and basic calculations.
 
-## 🇬🇧 English
+Bộ sưu tập các chương trình Python cơ bản phục vụ tính toán và thực hành lập trình.
 
-A beginner-friendly Python project that implements basic mathematical operations and utility functions.
+### 📁 Projects | Các chương trình
 
-### Features
+**1. Basic Math Functions – Bộ công cụ tính toán**
+- Addition
+- Multiplication
+- Even number detection
+- Circle area calculation
 
-- Addition of two numbers.
-- Multiplication of two numbers.
-- Even number detection.
-- Circle area calculation using the mathematical constant Pi.
-- Sample datasets for testing functions.
+**2. Pocket Calculator – Máy tính bỏ túi**
+- Addition, subtraction, multiplication
+- Division with zero-division handling
+- Floor division and modulo
+- Exponentiation
+- Interactive user input
 
-### Technologies
+### 🛠️ Technologies
 - Python 3
-- Math module
+- Built-in `math` module
+- Basic functions and conditional statements
+- User input and output
 
-### Example Usage
+### 🎯 Learning Objectives | Mục tiêu học tập
 
-```python
-import math
+- Practice Python fundamentals.
+- Understand mathematical operations.
+- Work with functions and conditional logic.
+- Build simple interactive command-line applications.
 
-def add(a, b):
-    return a + b
+**Developer:** Phan Kien Tuong
 
-def multiply(a, b):
-    return a * b
-
-def is_even(n):
-    return n % 2 == 0
-
-def calculate_circle_area(r):
-    return math.pi * (r ** 2)
-```
-
-## 🇻🇳 Tiếng Việt
-
-Dự án Python cơ bản nhằm xây dựng bộ công cụ thực hiện các phép tính toán học và xử lý dữ liệu đơn giản.
-
-### Chức năng
-
-- Phép cộng hai số.
-- Phép nhân hai số.
-- Kiểm tra số chẵn.
-- Tính diện tích hình tròn sử dụng hằng số Pi.
-- Các bộ dữ liệu mẫu để kiểm tra chức năng.
-
-### Công nghệ
-- Python 3
-- Thư viện Math
-
----
-
-**Project Type:** Python Learning Project
-
-**Developer:** Phan Kiến Tường
-
-*Learning Python through practical exercises.*
+*Learning Python through practical projects.*
